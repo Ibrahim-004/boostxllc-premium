@@ -30,19 +30,19 @@ nav{display:flex;gap:24px;align-items:center}nav a{text-decoration:none;font-wei
 .btn-primary{background:var(--blue);color:#fff;box-shadow:0 16px 34px rgba(11,99,229,.35)}
 .btn-green{background:var(--green);color:#fff;box-shadow:0 16px 34px rgba(18,183,106,.3)}
 .btn-ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
-.hero{position:relative;min-height:100svh;background:var(--navy);color:#fff;overflow:hidden}
+.hero{position:relative;height:560vh;background:var(--navy);color:#fff;padding:0}.hero-sticky{position:sticky;top:0;height:100svh;overflow:hidden}
 #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,28,64,.88) 0%,rgba(4,28,64,.62) 42%,rgba(4,28,64,.05) 72%);pointer-events:none}
 .hero-inner{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:150px clamp(20px,5vw,56px) 90px}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:950;color:#8fd2ff}
 .eyebrow:before{content:"";width:30px;height:3px;border-radius:99px;background:var(--amber)}
-h1{max-width:720px;margin:18px 0;font-size:clamp(46px,7.2vw,88px);line-height:.96;letter-spacing:-.04em}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;max-width:720px;margin:18px 0;font-size:clamp(46px,7.2vw,88px);line-height:.96;letter-spacing:-.04em}
 h1 .accent{color:var(--sky)}
 .hero p.lead{max-width:610px;font-size:clamp(17px,2.2vw,21px);line-height:1.55;color:#dceaff}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .trustline{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
 .trustline span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:9px 13px;font-size:13px;font-weight:800}
-.scene-hint{position:absolute;z-index:3;right:22px;bottom:22px;background:rgba(4,28,64,.78);border:1px solid rgba(255,255,255,.22);color:#dceaff;border-radius:99px;padding:10px 14px;font-size:13px;font-weight:800}
+.chapter-pill{display:inline-block;margin-top:22px;border:1px solid rgba(255,255,255,.55);border-radius:99px;padding:9px 15px;font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#fff}.story-progress{position:absolute;z-index:4;left:50%;bottom:30px;transform:translateX(-50%);width:min(340px,42vw);height:2px;background:rgba(255,255,255,.28)}.story-progress span{display:block;height:100%;width:0;background:#fff}.story-counter{position:absolute;z-index:4;right:28px;bottom:22px;font-weight:900;letter-spacing:.12em;color:#fff}.story-dots{position:absolute;z-index:4;right:28px;top:50%;transform:translateY(-50%);display:grid;gap:12px}.story-dots span{width:8px;height:8px;border-radius:50%;border:1px solid #fff;opacity:.55}.story-dots span.active{background:#fff;opacity:1}.fade-swap{transition:opacity .45s ease,transform .45s ease}.fade-swap.out{opacity:0;transform:translateY(14px)}.scene-hint{position:absolute;z-index:3;right:22px;bottom:22px;background:rgba(4,28,64,.78);border:1px solid rgba(255,255,255,.22);color:#dceaff;border-radius:99px;padding:10px 14px;font-size:13px;font-weight:800}
 section{padding:clamp(70px,9vw,118px) clamp(20px,5vw,56px)}
 .wrap{max-width:1240px;margin:0 auto}
 .section-head{max-width:760px;margin-bottom:42px}
@@ -107,13 +107,13 @@ footer strong{color:#fff;font-size:22px}
 </header>
 
 <main id="main">
-<section class="hero" id="top" aria-label="BoostXLLC interactive 3D introduction">
+<section class="hero" id="top" aria-label="BoostXLLC interactive 3D introduction"><div class="hero-sticky">
   <canvas id="scene" aria-label="Interactive natural 3D street with a grocery shop, plumber, AC mechanic and growing business"></canvas>
   <div class="hero-shade"></div>
   <div class="hero-inner">
-    <span class="eyebrow">Meta Ads · SEO · Local growth</span>
-    <h1>Your next customer is already <span class="accent">looking for you.</span></h1>
-    <p class="lead">BoostXLLC helps plumbers, AC mechanics and grocery shops turn nearby searches and social media attention into calls, orders and bookings.</p>
+    <span class="eyebrow fade-swap" id="chapterEyebrow">01 · The quiet street</span>
+    <h1 class="fade-swap" id="chapterTitle">Before the phone rings.</h1>
+    <p class="lead fade-swap" id="chapterLead">A grocery shop, a plumber and an AC mechanic wait on the same street. The skill is there. The customers have not found them yet.</p><span class="chapter-pill fade-swap" id="chapterPill">Local service businesses</span>
     <div class="hero-ctas">
       <a class="btn btn-primary" href="#book" data-track="hero_book_click">Book a free consultation</a>
       <a class="btn btn-ghost" href="#services" data-track="hero_services_click">Explore services</a>
@@ -122,7 +122,7 @@ footer strong{color:#fff;font-size:22px}
       <span>Built for local service businesses</span><span>Premium interactive 3D experience</span><span>Clear next step: WhatsApp or booking</span>
     </div>
   </div>
-  <div class="scene-hint">Move your mouse or touch the scene</div>
+  <div class="scene-hint">Scroll controls the camera</div><div class="story-progress"><span id="storyProgress"></span></div><div class="story-counter" id="storyCounter">01 / 05</div><div class="story-dots" id="storyDots"><span class="active"></span><span></span><span></span><span></span><span></span></div></div>
 </section>
 
 <section id="services">
@@ -305,6 +305,37 @@ footer strong{color:#fff;font-size:22px}
     });
   });
 
+
+  var chapters=[
+    {eyebrow:"01 · The quiet street",title:"Before the phone rings.",lead:"A grocery shop, a plumber and an AC mechanic wait on the same street. The skill is there. The customers have not found them yet.",pill:"Local service businesses"},
+    {eyebrow:"02 · The work is real",title:"Good work deserves to be found.",lead:"Fresh goods on the shelf. A pipe repaired with care. Cool air restored. Every business has a story worth showing.",pill:"Plumber · AC mechanic · Grocery"},
+    {eyebrow:"03 · The first signal",title:"Then the right people see you.",lead:"Meta Ads create attention nearby. SEO helps customers find you at the exact moment they search.",pill:"Meta Ads · SEO"},
+    {eyebrow:"04 · The spark",title:"Attention becomes action.",lead:"A clear offer and a premium interactive experience guide visitors toward WhatsApp, booking and real enquiries.",pill:"Calls · Orders · Bookings"},
+    {eyebrow:"05 · The growth",title:"Your next customer is already looking for you.",lead:"BoostXLLC turns local visibility into momentum, so a small business can grow with confidence.",pill:"Book a free consultation"}
+  ];
+  var currentChapter=-1;
+  function updateChapter(progress){
+    var index=Math.min(4,Math.floor(progress*5));
+    var bar=document.getElementById("storyProgress");
+    if(bar)bar.style.width=(progress*100)+"%";
+    if(index===currentChapter)return;
+    currentChapter=index;
+    var ids=["chapterEyebrow","chapterTitle","chapterLead","chapterPill"];
+    ids.forEach(function(id){document.getElementById(id).classList.add("out");});
+    setTimeout(function(){
+      document.getElementById("chapterEyebrow").textContent=chapters[index].eyebrow;
+      document.getElementById("chapterTitle").textContent=chapters[index].title;
+      document.getElementById("chapterLead").textContent=chapters[index].lead;
+      document.getElementById("chapterPill").textContent=chapters[index].pill;
+      document.getElementById("storyCounter").textContent="0"+(index+1)+" / 05";
+      document.querySelectorAll("#storyDots span").forEach(function(dot,i){dot.classList.toggle("active",i===index);});
+      ids.forEach(function(id){document.getElementById(id).classList.remove("out");});
+    },reduced?0:260);
+  }
+  window.addEventListener("scroll",function(){
+    var hero=document.querySelector(".hero");var rect=hero.getBoundingClientRect();
+    updateChapter(Math.min(1,Math.max(0,-rect.top/Math.max(1,hero.offsetHeight-window.innerHeight))));
+  },{passive:true});
   function loadThree(callback){
     if(window.THREE){callback();return;}
     var script=document.createElement("script");
@@ -513,12 +544,12 @@ footer strong{color:#fff;font-size:22px}
       var t=reduced?0:clock.getElapsedTime();
       mouse.x+=(target.x-mouse.x)*.045;
       mouse.y+=(target.y-mouse.y)*.045;
-      var scrollP=Math.min(1,window.scrollY/Math.max(1,window.innerHeight*1.15));
+      var heroEl=document.querySelector(".hero");var heroRect=heroEl.getBoundingClientRect();var scrollP=Math.min(1,Math.max(0,-heroRect.top/Math.max(1,heroEl.offsetHeight-window.innerHeight)));updateChapter(scrollP);
       var fx=focusX[focusMode]||0;
       camera.position.x+=((fx+mouse.x*2.2)-camera.position.x)*.035;
       camera.position.y+=((6.2-mouse.y*1.1-scrollP*1.4)-camera.position.y)*.035;
-      camera.position.z+=((27-scrollP*13)-camera.position.z)*.035;
-      camera.lookAt(camera.position.x*.35,3.3,-14);
+      camera.position.z+=((27-scrollP*38)-camera.position.z)*.045;
+      camera.lookAt(camera.position.x*.35,3.3,camera.position.z-18);
       people.forEach(function(p){
         p.g.position.y=(p.g===mechanic?1.55:0)+(reduced?0:Math.abs(Math.sin(t*2.2+p.phase))*.07);
         if(p.wave&&!reduced)p.right.rotation.z=-2.55+Math.sin(t*5+p.phase)*.38;
