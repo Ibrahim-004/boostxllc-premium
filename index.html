@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BoostXLLC | Meta Ads and SEO for Local Service Businesses</title>
+<meta name="description" content="BoostXLLC helps plumbers, AC mechanics and grocery shops grow with Meta Ads, SEO and a premium interactive 3D website experience that turns visitors into bookings.">
+<link rel="canonical" href="https://boostxllc-premium.vercel.app/">
+<meta property="og:title" content="BoostXLLC. Driving Growth Through Precision PPC & SEO">
+<meta property="og:description" content="Meta Ads and SEO for plumbers, AC mechanics and grocery shops. See the growth, then book your consultation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://boostxllc-premium.vercel.app/">
+<meta name="theme-color" content="#062a5e">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"BoostXLLC","slogan":"Driving Growth Through Precision PPC & SEO","description":"Digital marketing agency offering Meta Ads and SEO for local service businesses.","areaServed":"Local service businesses","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Meta Ads"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"SEO"}}]}
+</script>
+<style>
+:root{--navy:#062a5e;--blue:#0b63e5;--sky:#38b6ff;--ink:#0b1c33;--muted:#52657d;--paper:#f7faff;--line:#dbe7f5;--green:#12b76a;--amber:#ffb020}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+a{color:inherit}button{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:10px 14px;border-radius:10px}
+header{position:fixed;z-index:50;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(16px,4vw,44px);background:rgba(6,42,94,.92);color:#fff;backdrop-filter:blur(12px)}
+.logo{display:flex;align-items:center;gap:11px;font-weight:950;letter-spacing:.01em;text-decoration:none}
+.logo-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--blue);box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);font-size:22px}
+.logo small{display:block;font-size:10px;font-weight:700;color:#bcd7ff;letter-spacing:.04em}
+nav{display:flex;gap:24px;align-items:center}nav a{text-decoration:none;font-weight:750;font-size:14px;color:#dceaff}nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;text-decoration:none;border-radius:99px;padding:14px 21px;font-weight:900;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 16px 34px rgba(11,99,229,.35)}
+.btn-green{background:var(--green);color:#fff;box-shadow:0 16px 34px rgba(18,183,106,.3)}
+.btn-ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.hero{position:relative;min-height:100svh;background:var(--navy);color:#fff;overflow:hidden}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,28,64,.88) 0%,rgba(4,28,64,.62) 42%,rgba(4,28,64,.05) 72%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:150px clamp(20px,5vw,56px) 90px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:950;color:#8fd2ff}
+.eyebrow:before{content:"";width:30px;height:3px;border-radius:99px;background:var(--amber)}
+h1{max-width:720px;margin:18px 0;font-size:clamp(46px,7.2vw,88px);line-height:.96;letter-spacing:-.04em}
+h1 .accent{color:var(--sky)}
+.hero p.lead{max-width:610px;font-size:clamp(17px,2.2vw,21px);line-height:1.55;color:#dceaff}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.trustline{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.trustline span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:9px 13px;font-size:13px;font-weight:800}
+.scene-hint{position:absolute;z-index:3;right:22px;bottom:22px;background:rgba(4,28,64,.78);border:1px solid rgba(255,255,255,.22);color:#dceaff;border-radius:99px;padding:10px 14px;font-size:13px;font-weight:800}
+section{padding:clamp(70px,9vw,118px) clamp(20px,5vw,56px)}
+.wrap{max-width:1240px;margin:0 auto}
+.section-head{max-width:760px;margin-bottom:42px}
+.section-head h2{font-size:clamp(36px,5vw,60px);line-height:1;letter-spacing:-.035em;margin:14px 0}
+.section-head p{color:var(--muted);font-size:18px;line-height:1.55}
+.section-head .eyebrow{color:var(--blue)}
+.grid{display:grid;gap:20px}.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:0 18px 44px rgba(11,28,51,.07)}
+.service-card{cursor:pointer;text-align:left;width:100%;transition:transform .25s,border-color .25s,box-shadow .25s}
+.service-card:hover,.service-card.active{transform:translateY(-6px);border-color:var(--blue);box-shadow:0 26px 54px rgba(11,99,229,.18)}
+.icon{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:28px;background:#e8f2ff;margin-bottom:18px}
+.card h3{font-size:24px;margin:0 0 10px;letter-spacing:-.02em}.card p{color:var(--muted);line-height:1.55;margin:0}
+.card ul{margin:18px 0 0;padding-left:19px;color:var(--muted);line-height:1.75}
+.audience{background:#fff}
+.audience-card{overflow:hidden;padding:0}
+.audience-visual{height:190px;display:grid;place-items:center;font-size:76px}
+.audience-body{padding:26px}
+.compare-wrap{background:var(--navy);color:#fff}
+.compare-wrap .section-head p{color:#bcd7ff}
+.compare{position:relative;height:430px;border-radius:30px;overflow:hidden;border:1px solid rgba(255,255,255,.25)}
+.compare-panel{position:absolute;inset:0;padding:clamp(24px,5vw,52px);display:flex;flex-direction:column;justify-content:flex-end}
+.compare-before{background:#334155}
+.compare-after{background:#0b63e5;clip-path:inset(0 0 0 var(--split,52%))}
+.compare h3{font-size:clamp(30px,5vw,54px);margin:0 0 12px;letter-spacing:-.03em}
+.compare p{max-width:520px;line-height:1.55;color:#e6f0ff}
+.compare input{position:absolute;z-index:4;left:24px;right:24px;bottom:22px;width:calc(100% - 48px);accent-color:var(--amber);height:34px;cursor:ew-resize}
+.compare-tag{position:absolute;top:22px;z-index:3;background:rgba(4,28,64,.75);border-radius:99px;padding:8px 13px;font-weight:900;font-size:13px}
+.tag-before{left:22px}.tag-after{right:22px}
+.steps{counter-reset:step}
+.step{position:relative;padding-top:76px}
+.step:before{counter-increment:step;content:counter(step);position:absolute;top:24px;left:28px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;font-weight:950}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;margin-bottom:14px}
+.faq summary{cursor:pointer;font-weight:900;font-size:18px}
+.faq p{color:var(--muted);line-height:1.6}
+.booking{background:#eaf3ff}
+.booking-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:0 24px 54px rgba(11,28,51,.1)}
+label{display:block;font-weight:850;margin:18px 0 8px}
+input,select,textarea{width:100%;border:1px solid #bfd2ea;border-radius:14px;padding:14px 15px;font:inherit;background:#fbfdff}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(56,182,255,.35);border-color:var(--blue)}
+.error{color:#c81e1e;font-size:14px;margin-top:6px;min-height:18px}
+.success{display:none;background:#e8fff3;border:1px solid #9fe8c1;color:#075e35;border-radius:18px;padding:18px;margin-top:20px;line-height:1.55}
+footer{background:#041c40;color:#bcd7ff;padding:52px clamp(20px,5vw,56px) 110px}
+footer .wrap{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+footer strong{color:#fff;font-size:22px}
+.sticky-cta{position:fixed;z-index:60;left:12px;right:12px;bottom:12px;display:none;gap:10px}
+.sticky-cta a{flex:1}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.grid-3,.grid-2,.booking-grid{grid-template-columns:1fr}nav a:not(.btn){display:none}.hero-inner{padding-top:126px}.hero-shade{background:linear-gradient(180deg,rgba(4,28,64,.9),rgba(4,28,64,.45) 58%,rgba(4,28,64,.08))}.sticky-cta{display:flex}.scene-hint{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="#top" aria-label="BoostXLLC home"><span class="logo-mark">B</span><span>BoostXLLC<small>Driving Growth Through Precision PPC &amp; SEO</small></span></a>
+  <nav aria-label="Main navigation">
+    <a href="#services">Services</a><a href="#audience">Who we help</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+    <a class="btn btn-primary" href="#book" data-track="nav_book_click">Book a consultation</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-label="BoostXLLC interactive 3D introduction">
+  <canvas id="scene" aria-label="Interactive natural 3D street with a grocery shop, plumber, AC mechanic and growing business"></canvas>
+  <div class="hero-shade"></div>
+  <div class="hero-inner">
+    <span class="eyebrow">Meta Ads · SEO · Local growth</span>
+    <h1>Your next customer is already <span class="accent">looking for you.</span></h1>
+    <p class="lead">BoostXLLC helps plumbers, AC mechanics and grocery shops turn nearby searches and social media attention into calls, orders and bookings.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#book" data-track="hero_book_click">Book a free consultation</a>
+      <a class="btn btn-ghost" href="#services" data-track="hero_services_click">Explore services</a>
+    </div>
+    <div class="trustline" aria-label="Service focus">
+      <span>Built for local service businesses</span><span>Premium interactive 3D experience</span><span>Clear next step: WhatsApp or booking</span>
+    </div>
+  </div>
+  <div class="scene-hint">Move your mouse or touch the scene</div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Services</span>
+      <h2>Marketing that makes the phone ring.</h2>
+      <p>Select a service to change the focus of the interactive experience and see how each channel supports the same goal: more qualified enquiries.</p>
+    </div>
+    <div class="grid grid-3">
+      <button class="card service-card active reveal" type="button" data-focus="ads" data-track="service_meta_ads">
+        <span class="icon" aria-hidden="true">◎</span><h3>Meta Ads</h3>
+        <p>Reach nearby customers on Facebook and Instagram with offers built around calls, messages and bookings.</p>
+        <ul><li>Local audience targeting</li><li>Creative built for response</li><li>Message and booking campaigns</li></ul>
+      </button>
+      <button class="card service-card reveal" type="button" data-focus="seo" data-track="service_seo">
+        <span class="icon" aria-hidden="true">⌕</span><h3>SEO</h3>
+        <p>Help customers find your business when they search for a plumber, AC repair or grocery shop near them.</p>
+        <ul><li>Local search visibility</li><li>Service page structure</li><li>Technical SEO foundations</li></ul>
+      </button>
+      <button class="card service-card reveal" type="button" data-focus="growth" data-track="service_growth">
+        <span class="icon" aria-hidden="true">↗</span><h3>Interactive 3D Website</h3>
+        <p>A premium website experience that shows your value clearly and makes the next action feel obvious.</p>
+        <ul><li>Natural interactive 3D objects</li><li>Conversion focused sections</li><li>Fast mobile experience</li></ul>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="audience" id="audience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Who we help</span>
+      <h2>Made for businesses people call when they need help.</h2>
+      <p>Your customers decide quickly. Your marketing should answer three questions fast: what you do, where you serve, and how to reach you.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card audience-card reveal"><div class="audience-visual" style="background:#e8f2ff" aria-hidden="true">🔧</div><div class="audience-body"><h3>Plumbers</h3><p>Turn urgent searches and local ads into booked repair visits with clear service pages and one tap contact.</p></div></article>
+      <article class="card audience-card reveal"><div class="audience-visual" style="background:#e6fbff" aria-hidden="true">❄️</div><div class="audience-body"><h3>AC Mechanics</h3><p>Fill service slots during hot weeks with targeted campaigns, seasonal offers and fast booking paths.</p></div></article>
+      <article class="card audience-card reveal"><div class="audience-visual" style="background:#eafff2" aria-hidden="true">🛒</div><div class="audience-body"><h3>Grocery Shops</h3><p>Bring nearby households back more often with local visibility, fresh offers and an experience that feels premium.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="compare-wrap" aria-label="Before and after comparison">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The difference</span>
+      <h2>From quiet days to a business that feels alive.</h2>
+      <p>Drag the slider. This is the journey your customer should feel: confusion and silence on one side, clarity and action on the other.</p>
+    </div>
+    <div class="compare reveal" id="compare">
+      <span class="compare-tag tag-before">Before</span><span class="compare-tag tag-after">With BoostXLLC</span>
+      <div class="compare-panel compare-before"><h3>Missed calls. Empty slots.</h3><p>Customers cannot find you, offers are unclear, and good work depends on luck.</p></div>
+      <div class="compare-panel compare-after"><h3>Bookings. Orders. Momentum.</h3><p>Customers find you, understand your offer, and take the next step through WhatsApp or booking.</p></div>
+      <input id="compareRange" type="range" min="8" max="92" value="52" aria-label="Compare before and after BoostXLLC">
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>A clear path from first click to booked customer.</h2>
+      <p>No confusing marketing language. Each step has one job and one measurable next action.</p>
+    </div>
+    <div class="grid grid-3 steps">
+      <article class="card step reveal"><h3>Discover</h3><p>We learn your services, service area, best customers and the action that matters most.</p></article>
+      <article class="card step reveal"><h3>Attract</h3><p>Meta Ads and SEO bring nearby customers to a premium interactive experience built around your offer.</p></article>
+      <article class="card step reveal"><h3>Convert</h3><p>Clear calls to action guide visitors to WhatsApp, booking or a consultation without friction.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">FAQ</span><h2>Questions local owners ask first.</h2></div>
+    <details class="reveal"><summary>Which businesses is BoostXLLC built for?</summary><p>Local service and retail businesses, especially plumbers, AC mechanics and grocery shops that depend on nearby customers.</p></details>
+    <details class="reveal"><summary>Do I need Meta Ads, SEO, or both?</summary><p>Meta Ads can create demand quickly. SEO helps customers find you when they search. The right mix depends on your market, budget and urgency, which we clarify in the consultation.</p></details>
+    <details class="reveal"><summary>Why an interactive 3D website?</summary><p>It makes your business feel premium and memorable, shows your services visually, and guides visitors toward one clear action instead of leaving them to figure it out.</p></details>
+    <details class="reveal"><summary>What happens after I book?</summary><p>You share your business details in the form. BoostXLLC reviews your goals and prepares the next step for your consultation.</p></details>
+  </div>
+</section>
+
+<section class="booking" id="book">
+  <div class="wrap booking-grid">
+    <div class="section-head reveal">
+      <span class="eyebrow">Book a consultation</span>
+      <h2>Tell us what you want to grow.</h2>
+      <p>Share your business type, service area and preferred contact method. The form validates your details and prepares a clear consultation summary.</p>
+      <div class="trustline" style="margin-top:24px"><span style="background:#fff;color:var(--navy);border-color:var(--line)">Meta Ads</span><span style="background:#fff;color:var(--navy);border-color:var(--line)">SEO</span><span style="background:#fff;color:var(--navy);border-color:var(--line)">Interactive 3D</span></div>
+    </div>
+    <form id="bookingForm" novalidate>
+      <label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Your full name"><div class="error" data-error="name"></div>
+      <label for="business">Business name</label><input id="business" name="business" autocomplete="organization" required placeholder="Business name"><div class="error" data-error="business"></div>
+      <label for="type">Business type</label>
+      <select id="type" name="type" required><option value="">Select business type</option><option>Plumber</option><option>AC mechanic</option><option>Grocery shop</option><option>Other local business</option></select><div class="error" data-error="type"></div>
+      <label for="contact">WhatsApp number or email</label><input id="contact" name="contact" autocomplete="email" required placeholder="WhatsApp number or email"><div class="error" data-error="contact"></div>
+      <label for="goal">Main goal</label>
+      <select id="goal" name="goal" required><option value="">Select your main goal</option><option>More calls</option><option>More bookings</option><option>More orders</option><option>More store visits</option></select><div class="error" data-error="goal"></div>
+      <label for="message">Anything we should know?</label><textarea id="message" name="message" rows="4" placeholder="Service area, current challenge, or preferred time"></textarea>
+      <button class="btn btn-green" type="submit" style="width:100%;margin-top:22px" data-track="booking_submit">Request my consultation</button>
+      <div class="success" id="formSuccess" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>BoostXLLC</strong><p>Driving Growth Through Precision PPC &amp; SEO</p></div>
+    <div><p>Meta Ads · SEO · Interactive 3D websites for local businesses.</p><p><a href="#book">Book a consultation</a> · <a href="#services">Services</a> · <a href="#faq">FAQ</a></p></div>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn btn-primary" href="#book" data-track="sticky_book_click">Book consultation</a>
+  <a class="btn btn-ghost" href="#services" data-track="sticky_services_click">Services</a>
+</div>
+<script>
+(function(){
+  "use strict";
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.dataLayer=window.dataLayer||[];
+  function track(name){window.dataLayer.push({event:name,agency:"BoostXLLC"});}
+  document.querySelectorAll("[data-track]").forEach(function(el){
+    el.addEventListener("click",function(){track(el.getAttribute("data-track"));});
+  });
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in");});
+  },{threshold:.14});
+  document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+
+  var compare=document.getElementById("compare");
+  var range=document.getElementById("compareRange");
+  function setCompare(){compare.style.setProperty("--split",range.value+"%");}
+  range.addEventListener("input",setCompare);setCompare();
+
+  var form=document.getElementById("bookingForm");
+  form.addEventListener("submit",function(event){
+    event.preventDefault();
+    var data=new FormData(form);var valid=true;
+    ["name","business","type","contact","goal"].forEach(function(field){
+      var value=String(data.get(field)||"").trim();
+      var error=document.querySelector('[data-error="'+field+'"]');
+      var message="";
+      if(!value)message="This field is required.";
+      if(field==="contact"&&value){
+        var email=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+        var phone=value.replace(/\D/g,"").length>=7;
+        if(!email&&!phone)message="Enter a valid WhatsApp number or email.";
+      }
+      error.textContent=message;
+      if(message)valid=false;
+    });
+    if(!valid)return;
+    track("booking_form_valid");
+    var summary={
+      name:data.get("name"),business:data.get("business"),type:data.get("type"),
+      contact:data.get("contact"),goal:data.get("goal"),message:data.get("message"),
+      createdAt:new Date().toISOString()
+    };
+    try{localStorage.setItem("boostxllcConsultation",JSON.stringify(summary));}catch(e){}
+    var box=document.getElementById("formSuccess");
+    box.style.display="block";
+    box.innerHTML="<strong>Request prepared successfully.</strong><br>"+
+      summary.business+" · "+summary.type+" · Goal: "+summary.goal+
+      "<br>BoostXLLC will use your contact detail for the consultation next step.";
+    box.scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"});
+  });
+
+  var focusMode="ads";
+  document.querySelectorAll(".service-card").forEach(function(card){
+    card.addEventListener("click",function(){
+      document.querySelectorAll(".service-card").forEach(function(c){c.classList.remove("active");});
+      card.classList.add("active");
+      focusMode=card.getAttribute("data-focus");
+      document.querySelector(".hero").scrollIntoView({behavior:reduced?"auto":"smooth"});
+    });
+  });
+
+  function loadThree(callback){
+    if(window.THREE){callback();return;}
+    var script=document.createElement("script");
+    script.src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";
+    script.onload=callback;
+    script.onerror=function(){document.querySelector(".scene-hint").textContent="Interactive 3D is unavailable on this connection";};
+    document.head.appendChild(script);
+  }
+  if("requestIdleCallback" in window)requestIdleCallback(function(){loadThree(initScene);},{timeout:1200});
+  else setTimeout(function(){loadThree(initScene);},350);
+
+  function initScene(){
+    var canvas=document.getElementById("scene");
+    var renderer;
+    try{renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true});}
+    catch(e){return;}
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.7));
+    renderer.shadowMap.enabled=true;
+    renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+    var scene=new THREE.Scene();
+    scene.fog=new THREE.Fog(0x0a3d7d,34,92);
+    var camera=new THREE.PerspectiveCamera(52,1,.1,160);
+    camera.position.set(0,6.2,27);
+    scene.add(new THREE.HemisphereLight(0xffffff,0x2d6a4f,1.05));
+    var sun=new THREE.DirectionalLight(0xfff2d8,1.35);
+    sun.position.set(14,22,16);sun.castShadow=true;
+    sun.shadow.mapSize.set(1024,1024);
+    sun.shadow.camera.left=-28;sun.shadow.camera.right=28;sun.shadow.camera.top=28;sun.shadow.camera.bottom=-28;
+    scene.add(sun);
+
+    function mat(color,rough){return new THREE.MeshStandardMaterial({color:color,roughness:rough==null?.72:rough,metalness:.03});}
+    function box(w,h,d,color,x,y,z,parent){
+      var m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat(color));
+      m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;(parent||scene).add(m);return m;
+    }
+    function cyl(rt,rb,h,color,x,y,z,parent){
+      var m=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,20),mat(color));
+      m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;(parent||scene).add(m);return m;
+    }
+    function ball(r,color,x,y,z,parent){
+      var m=new THREE.Mesh(new THREE.SphereGeometry(r,24,18),mat(color,.58));
+      m.position.set(x,y,z);m.castShadow=true;(parent||scene).add(m);return m;
+    }
+    function sign(text,w,h,bg,fg,x,y,z,parent){
+      var c=document.createElement("canvas");c.width=512;c.height=Math.round(512*h/w);
+      var g=c.getContext("2d");g.fillStyle=bg;g.fillRect(0,0,c.width,c.height);
+      g.fillStyle=fg;g.textAlign="center";g.textBaseline="middle";
+      g.font="900 "+Math.min(72,c.height*.52)+"px system-ui, sans-serif";
+      g.fillText(text,c.width/2,c.height/2);
+      var m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),
+        new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c)}));
+      m.position.set(x,y,z);(parent||scene).add(m);return m;
+    }
+    var people=[],floaters=[],bars=[];
+    function person(x,z,shirt,skin,wave){
+      var g=new THREE.Group();g.position.set(x,0,z);scene.add(g);
+      cyl(.17,.2,1.05,0x24344d,-.24,.55,0,g);cyl(.17,.2,1.05,0x24344d,.24,.55,0,g);
+      box(.34,.16,.58,0x24344d,-.24,.08,.12,g);box(.34,.16,.58,0x24344d,.24,.08,.12,g);
+      var torso=new THREE.Mesh(new THREE.SphereGeometry(.56,24,18),mat(shirt));
+      torso.scale.set(.95,1.2,.72);torso.position.y=1.68;torso.castShadow=true;g.add(torso);
+      ball(.45,skin,0,2.74,0,g);
+      var hair=ball(.47,0x2b211c,0,2.94,-.07,g);hair.scale.set(1,.62,1);
+      [-1,1].forEach(function(side){
+        var white=ball(.105,0xffffff,side*.16,2.78,.39,g);white.scale.set(.82,1.12,.45);
+        var eye=ball(.06,0x2b211c,side*.16,2.77,.47,g);eye.scale.set(.8,1.15,.45);
+        ball(.022,0xffffff,side*.14,2.82,.52,g);
+        var brow=box(.2,.035,.03,0x3a2a22,side*.16,2.96,.43,g);brow.rotation.z=side*-.14;
+        var blush=ball(.11,0xffa7a0,side*.29,2.6,.37,g);blush.scale.set(1,.55,.35);
+      });
+      ball(.065,0xe8a37c,0,2.65,.45,g);
+      for(var i=0;i<7;i++){
+        var a=Math.PI*(.15+.7*i/6);
+        ball(.032,0x8a4b3a,Math.cos(a)*.15,2.58-Math.sin(a)*.09,.44,g);
+      }
+      function arm(side){
+        var pivot=new THREE.Group();pivot.position.set(side*.55,2.18,0);g.add(pivot);
+        cyl(.13,.15,1.05,shirt,0,-.48,0,pivot);ball(.16,skin,0,-1.05,0,pivot);
+        pivot.rotation.z=side*.18;return pivot;
+      }
+      var left=arm(-1),right=arm(1);
+      if(wave)right.rotation.z=-2.55;
+      people.push({g:g,left:left,right:right,wave:wave,phase:Math.random()*6.28});
+      return g;
+    }
+    function tree(x,z,s){
+      cyl(.2*s,.27*s,1.6*s,0x7a4a2b,x,.8*s,z);
+      ball(1.12*s,0x2e9e57,x,2.3*s,z);ball(.82*s,0x35c978,x-.7*s,1.85*s,z);ball(.82*s,0x35c978,x+.7*s,1.92*s,z);
+      ball(.15*s,0xff8fab,x-.35*s,2.65*s,z+.62*s);ball(.13*s,0xffd34d,x+.45*s,2.4*s,z+.68*s);
+    }
+    function shop(x,z,w,h,wall,roof,label,signColor){
+      var g=new THREE.Group();g.position.set(x,0,z);scene.add(g);
+      box(w,h,5,wall,0,h/2,0,g);
+      var r1=box(w*.58,.34,6.2,roof,-w*.26,h+.72,0,g);r1.rotation.z=.5;
+      var r2=box(w*.58,.34,6.2,roof,w*.26,h+.72,0,g);r2.rotation.z=-.5;
+      sign(label,w*.74,1.05,signColor,"#ffffff",0,h-.85,2.58,g);
+      box(w*.3,h*.4,.14,0x9edcff,-w*.25,h*.34,2.58,g);
+      box(w*.24,h*.54,.16,0x6f4525,w*.25,h*.27,2.58,g);
+      for(var i=0;i<6;i++)box(w*.14,.16,1.3,i%2?0xffffff:roof,-w*.37+i*w*.148,h*.62,3.1,g);
+      return g;
+    }
+    function crate(x,z,fruit){
+      box(1.5,.72,1.05,0xa96f3f,x,.38,z);
+      for(var i=0;i<6;i++)ball(.21,fruit,x-.48+(i%3)*.48,.9,z-.24+Math.floor(i/3)*.48);
+    }
+    function shelf(x,z){
+      box(3.6,3.4,.35,0x8a5a34,x,1.7,z-.28);
+      var colors=[0xff6b57,0xffb020,0x16b364,0x19c2d8,0x7c5cff,0xff8fab];
+      for(var row=0;row<3;row++){
+        var y=.75+row*1.02;box(3.5,.16,.9,0xa96f3f,x,y,z+.1);
+        for(var i=0;i<6;i++){
+          cyl(.21,.22,.64,colors[(row*2+i)%6],x-1.42+i*.57,y+.4,z+.12);
+          cyl(.22,.22,.1,0xfff3d6,x-1.42+i*.57,y+.77,z+.12);
+        }
+      }
+    }
+    function toolbox(x,z,color){box(1.25,.55,.65,color,x,.3,z);box(.75,.14,.16,0x40536b,x,.68,z);}
+    function wrench(x,y,z){
+      var h=box(.13,.9,.13,0xb9c7d6,x,y,z);h.rotation.z=.55;
+      var head=cyl(.26,.26,.12,0xd7e3ef,x+.3,y+.45,z);head.rotation.x=Math.PI/2;
+    }
+
+    var ground=new THREE.Mesh(new THREE.PlaneGeometry(110,90),mat(0x8fd19b,.95));
+    ground.rotation.x=-Math.PI/2;ground.position.z=-12;ground.receiveShadow=true;scene.add(ground);
+    box(11,.08,90,0x40536b,0,.02,-12);
+    box(3,.12,90,0xe8eef5,-7,.05,-12);box(3,.12,90,0xe8eef5,7,.05,-12);
+    for(var rz=18;rz>-44;rz-=6)box(.35,.04,2.6,0xffffff,0,.09,rz);
+    for(var fi=0;fi<56;fi++){
+      var side=fi%2?1:-1,fx=side*(6.1+(fi*37%10)*.32),fz=12-fi*1.05;
+      cyl(.025,.025,.34,0x2e9e57,fx,.17,fz);
+      ball(.11,[0xff8fab,0xffd34d,0xffffff,0xff6b57][fi%4],fx,.42,fz);
+    }
+    for(var ci=0;ci<7;ci++){
+      var cloud=new THREE.Group();cloud.position.set(-24+ci*8,13+(ci%3)*2,6-ci*7);scene.add(cloud);
+      ball(2.2,0xffffff,0,0,0,cloud);ball(1.6,0xffffff,-1.9,-.3,0,cloud);ball(1.7,0xffffff,1.9,-.22,0,cloud);
+      cloud.children.forEach(function(m){m.material=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.92});});
+      floaters.push({g:cloud,y:cloud.position.y,phase:ci});
+    }
+    ball(2.4,0xffd34d,24,17,-18);
+
+    shop(-10.5,-3,8,6.2,0xfff3d6,0xff6b57,"GROCERY","#16b364");
+    shop(10.5,-3,8,6.2,0xeaf2ff,0x0b63e5,"PLUMBER","#0b63e5");
+    shop(-10.5,-16,8,6.2,0xe9fff4,0x19c2d8,"AC REPAIR","#0e9db3");
+    shop(10.5,-16,8,6.2,0xffffff,0x062a5e,"BoostXLLC","#062a5e");
+    shelf(-6.2,1.2);crate(-5.5,-1.2,0xff6b57);crate(-7,-1.3,0xffb020);crate(-6.2,-2.7,0x7ed957);
+    cyl(.62,.72,1.15,0xe8dcc3,-8.2,.58,1.2);cyl(.56,.66,1,0xdcc7a3,-8.9,.5,0);
+    person(-4.9,2.2,0x16b364,0xf2b183,true);
+    // Plumber at work
+    cyl(.34,.34,3.4,0x19c2d8,7.6,1.7,-5.5);
+    var pipe=cyl(.3,.3,1.9,0x19c2d8,6.15,4.05,-5.5);pipe.rotation.z=Math.PI/2;
+    ball(.42,0x19c2d8,7.05,3.9,-5.5);
+    var plumber=person(6.1,-4.2,0x0b63e5,0xc97b4a,false);plumber.rotation.y=.45;
+    wrench(6.75,1.85,-4.7);toolbox(5.1,-3.2,0xff6b57);
+    for(var di=0;di<5;di++)ball(.09,0x54c8ff,7.55,.4+di*.3,-4.9);
+    // AC mechanic at work
+    box(2.5,1.55,.75,0xffffff,-7.7,4.7,-13.2);
+    for(var ai=0;ai<4;ai++)box(2.05,.13,.08,0x19c2d8,-7.7,4.25+ai*.32,-12.78);
+    var fan=cyl(.48,.48,.1,0xbfe0ff,-7.7,4.72,-12.74);fan.rotation.x=Math.PI/2;
+    var lad1=box(.14,4.4,.14,0xb9c7d6,-6.15,2.1,-12.3);lad1.rotation.z=.16;
+    var lad2=box(.14,4.4,.14,0xb9c7d6,-5.25,2.1,-12.3);lad2.rotation.z=.16;
+    for(var li=0;li<5;li++)box(1,.11,.14,0xd7e3ef,-5.7,.65+li*.82,-12.3);
+    var mechanic=person(-5.7,-11.9,0x0e9db3,0x8a5a3b,false);mechanic.position.y=1.55;mechanic.rotation.y=-.5;
+    wrench(-6.35,4.35,-12.1);toolbox(-4.6,-11.2,0x19c2d8);
+    for(var wi=0;wi<6;wi++)ball(.13,0xbfefff,-6.9+wi*.3,3.6-Math.sin(wi)*.12,-11.85);
+    person(5.2,-11,0x062a5e,0xc97b4a,true);
+    person(-4.6,-20,0xff8c42,0xf2b183,true);
+    person(4.6,-20,0x7c5cff,0x8a5a3b,true);
+    tree(-7.5,5,1);tree(7.5,5,1.1);tree(-7.5,-21,.95);tree(7.5,-21,1);
+    // Growth phone and chart
+    var phone=new THREE.Group();phone.position.set(6.2,3.4,-25);phone.rotation.y=-.32;scene.add(phone);
+    box(2.7,5.3,.32,0x062a5e,0,0,0,phone);
+    sign("BoostXLLC",2.35,4.7,"#f7faff","#0b63e5",0,0,.2,phone);
+    floaters.push({g:phone,y:3.4,phase:1.2});
+    for(var bi=0;bi<5;bi++){
+      var bar=box(.72,1+bi*.72,.72,[0x38b6ff,0x0b63e5,0x12b76a,0xffb020,0xff6b57][bi],
+        -5.8+bi*1.25,(1+bi*.72)/2,-24);
+      bars.push({m:bar,h:1+bi*.72,phase:bi*.7});
+    }
+    var arrow=box(5.6,.22,.22,0x12b76a,-3.3,4.65,-24);arrow.rotation.z=.42;
+    var tip=new THREE.Mesh(new THREE.ConeGeometry(.48,1.1,20),mat(0x12b76a));
+    tip.position.set(-.55,5.75,-24);tip.rotation.z=-1.05;tip.castShadow=true;scene.add(tip);
+    // Golden spark
+    var spark=new THREE.Group();spark.position.set(0,4.2,-18);scene.add(spark);
+    ball(.36,0xffd34d,0,0,0,spark);
+    for(var si=0;si<14;si++){
+      var a=si/14*Math.PI*2;
+      var ray=box(.09,.78,.09,si%2?0xffffff:0xffb020,Math.cos(a)*.95,Math.sin(a)*.95,0,spark);
+      ray.rotation.z=a+Math.PI/2;
+    }
+    floaters.push({g:spark,y:4.2,phase:2.4});
+
+    var mouse={x:0,y:0},target={x:0,y:0};
+    window.addEventListener("pointermove",function(e){
+      target.x=(e.clientX/window.innerWidth-.5)*2;
+      target.y=(e.clientY/window.innerHeight-.5)*2;
+    },{passive:true});
+    function resize(){
+      var w=canvas.clientWidth||window.innerWidth,h=canvas.clientHeight||window.innerHeight;
+      renderer.setSize(w,h,false);
+      camera.aspect=w/h;camera.updateProjectionMatrix();
+    }
+    window.addEventListener("resize",resize);resize();
+    var clock=new THREE.Clock();
+    var focusX={ads:3.2,seo:-3.2,growth:0};
+    function animate(){
+      requestAnimationFrame(animate);
+      var t=reduced?0:clock.getElapsedTime();
+      mouse.x+=(target.x-mouse.x)*.045;
+      mouse.y+=(target.y-mouse.y)*.045;
+      var scrollP=Math.min(1,window.scrollY/Math.max(1,window.innerHeight*1.15));
+      var fx=focusX[focusMode]||0;
+      camera.position.x+=((fx+mouse.x*2.2)-camera.position.x)*.035;
+      camera.position.y+=((6.2-mouse.y*1.1-scrollP*1.4)-camera.position.y)*.035;
+      camera.position.z+=((27-scrollP*13)-camera.position.z)*.035;
+      camera.lookAt(camera.position.x*.35,3.3,-14);
+      people.forEach(function(p){
+        p.g.position.y=(p.g===mechanic?1.55:0)+(reduced?0:Math.abs(Math.sin(t*2.2+p.phase))*.07);
+        if(p.wave&&!reduced)p.right.rotation.z=-2.55+Math.sin(t*5+p.phase)*.38;
+      });
+      floaters.forEach(function(f){if(!reduced)f.g.position.y=f.y+Math.sin(t*1.5+f.phase)*.22;});
+      bars.forEach(function(bar){
+        var s=reduced?1:1+Math.sin(t*2+bar.phase)*.08;
+        bar.m.scale.y=s;bar.m.position.y=bar.h*s/2;
+      });
+      if(!reduced)spark.rotation.z=t*.55;
+      renderer.render(scene,camera);
+    }
+    animate();
+  }
+})();
+</script>
+</body>
+</html>
